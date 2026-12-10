@@ -15,4 +15,4 @@ on:
 
 jobs:
   check:
-    uses: bats-lang/repository-prototype/.github/workflows/package-check.yml@67627cf51189f3032dff49d1431892733e523f23 # repository-prototype main 67627cf
+    uses: bats-lang/repository-prototype/.github/workflows/package-check.yml@a503b3605668e571fc77041f4a0c025573c12165 # repository-prototype PR 1033 head, evidence only: re-pin to the merged commit before ready
